@@ -1,4 +1,4 @@
-# PathSyn: A Dual-Path Deep Learning framework for Drug Synergy Prediction
+# PathSyn: A Dual-Path Deep Learning Framework for Drug Synergy Prediction
 
 PathSyn is a deep learning framework for **binary drug synergy prediction** from drug-pair and cell-line inputs. It combines molecular graph and ECFP representations with cell-line gene expression, pathway-level drug perturbation, and protein–protein interaction (PPI) graph attention.
 
