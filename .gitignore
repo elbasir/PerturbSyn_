@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# VS Code and IDE files
+.vscode/
+.idea/
+
+# Ubuntu / system / temporary files
+.DS_Store
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated model checkpoints
+checkpoints/
+
+# Experiment output
+runs/
+wandb/
+
+# Keep the data folder for now.
+# Large data files can use Git LFS.
+# data/
