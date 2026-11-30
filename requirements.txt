@@ -1,0 +1,11 @@
+# External dependencies identified from the repository's Python imports.
+# Install a CUDA-compatible PyTorch build separately if GPU acceleration is needed.
+torch
+torch-geometric
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+tqdm
+rdkit
