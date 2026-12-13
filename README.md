@@ -46,6 +46,7 @@ Requirements include Python, PyTorch, PyTorch Geometric, NumPy, pandas, scikit-l
 ```bash
 git clone https://github.com/YOUR_USERNAME/PerturbSyn_.git
 cd PerturbSyn_
+unzip data.zip
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
