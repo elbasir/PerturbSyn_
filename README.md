@@ -44,8 +44,8 @@ PathSyn/
 Requirements include Python, PyTorch, PyTorch Geometric, NumPy, pandas, scikit-learn, and tqdm. A CUDA-capable GPU is recommended for training; follow the installation instructions for PyTorch and PyTorch Geometric matching your CUDA/PyTorch versions.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PathSyn.git
-cd PathSyn
+git clone https://github.com/YOUR_USERNAME/PerturbSyn_.git
+cd PerturbSyn_
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
