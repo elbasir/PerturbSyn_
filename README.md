@@ -1,13 +1,13 @@
 ![My Photo](PathSyn_Workflow.png)
-# DualPathSyn: A Dual-Path Deep Learning Framework for Drug Synergy Prediction
+# PerturbSyn: A Dual-Path Deep Learning Framework for Drug Synergy Prediction
 
-DualPathSyn is a deep learning framework for **binary drug synergy prediction** from drug-pair and cell-line inputs. It combines molecular graph and ECFP representations with cell-line gene expression, pathway-level drug perturbation, and protein–protein interaction (PPI) graph attention.
+PerturbSyn is a deep learning framework for **binary drug synergy prediction** from drug-pair and cell-line inputs. It combines molecular graph and ECFP representations with cell-line gene expression, pathway-level drug perturbation, and protein–protein interaction (PPI) graph attention.
 
 > **Status:** This README describes the uploaded training code. The separate preprocessing, evaluation, and inference scripts were not provided for review; their exact commands and input formats should be documented before a public release. No benchmark performance or published citation is claimed here.
 
 ## Overview
 
-Given a triplet **(drug A, drug B, cell line)**, PathSyn predicts the probability of the positive (`1`) class.
+Given a triplet **(drug A, drug B, cell line)**, PerturbSyn predicts the probability of the positive (`1`) class.
 
 - **Pathway-aware branch:** each drug's ECFP fingerprint is encoded and combined with cell-line gene expression to estimate pathway-specific perturbations. A graph attention network processes the resulting unified PPI graph, and attention pooling produces a cell-context representation.
 - **Molecular graph branch:** shared graph transformer layers encode the molecular graphs of the two drugs, followed by global max pooling.
@@ -52,7 +52,7 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-Replace `YOUR_USERNAME` with the repository owner. The dependencies and supported versions in `requirements.txt` should be verified in the environment used to train PathSyn.
+Replace `YOUR_USERNAME` with the repository owner. The dependencies and supported versions in `requirements.txt` should be verified in the environment used to train PerturbSyn.
 
 ## Required training inputs
 
@@ -138,4 +138,4 @@ Scripts in `preprocessing/` prepare the dataset and cached features used by the 
 
 ## Citation and license
 
-If you use PathSyn in your work, please cite the associated publication when one is available. Add the actual paper details and an appropriate `LICENSE` file before publishing, after confirming you have rights to distribute the software and data.
+If you use PerturbSyn in your work, please cite the associated publication when one is available. Add the actual paper details and an appropriate `LICENSE` file before publishing, after confirming you have rights to distribute the software and data.
